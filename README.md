@@ -1,2 +1,5 @@
-# ahmedbahlol689.github.io
-Ahmed Rabie Bahloul — Software development portfolio and Arabic AI training samples in Arabic and English.
+# Ahmed Rabie Bahloul
+
+[View my portfolio](https://ahmedbahlol689.github.io/) in Arabic or English. Browse software projects, preview training materials and download editable PowerPoint samples.
+
+Open index.html in a browser. No build or dependencies required.
